@@ -1,0 +1,8 @@
+{
+    "global_admin": {
+        "system": "admin"
+    },
+    "antiqueoverlord_dev_galen_worker": {
+        "antiqueoverlord-dev-galen": "worker"
+    }
+}
